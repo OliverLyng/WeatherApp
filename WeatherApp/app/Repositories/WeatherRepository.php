@@ -8,6 +8,14 @@ use App\Models\Weather;
 
 class WeatherRepository
 {
+
+    /*
+
+    I have made 3 tables in the database to ensure not duplicating the icons for the weather condition.
+    One of the tables is for a specific location, to make it easier to search for data at a specific location. 
+
+    */
+
     public function createWeatherData(array $weatherData): Weather
     {
         return Weather::create([
